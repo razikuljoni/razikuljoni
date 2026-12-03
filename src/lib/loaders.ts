@@ -396,7 +396,70 @@ export const getBooks = makeLoader("books", async () => {
 });
 
 export const getWorkshopProjects = makeLoader("workshop_projects", async () => {
-  return db.select().from(workshopProjects).orderBy(asc(workshopProjects.order));
+  const rows = await db.select().from(workshopProjects).orderBy(asc(workshopProjects.order));
+  if (rows && rows.length > 0) return rows;
+  return [
+    {
+      id: 1,
+      slug: "alice-split-keyboard",
+      title: "Alice Split Mechanical Keyboard (QMK/VIA)",
+      badge: "Daily Driver",
+      timeframe: "3 Weeks",
+      categoryKey: "keyboards",
+      category: "Keyboards & Input",
+      icon: "keyboard",
+      summary: "Ergonomic 65% split Alice layout keyboard with custom brass plate, 3D-printed tenting case, and hotswap PCB running QMK.",
+      image: "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80",
+      highlights: JSON.stringify(["Custom QMK matrix configuration and custom layers", "Gasket-mounted brass plate for softer bottom out", "Tenting angle optimized for wrist alignment"]),
+      bom: JSON.stringify([{ item: "PCB", spec: "Custom Alice Hotswap PCB" }, { item: "Switches", spec: "Lubed Boba U4T tactile" }, { item: "Keycaps", spec: "PBT Dye-Sub Dolch" }]),
+      tools: JSON.stringify(["Soldering station", "Multimeter", "QMK Configurator"]),
+      learnings: "Achieving correct matrix polling with split serial communication over TRRS required careful debounce tuning in firmware.",
+      github: "https://github.com/razikuljoni",
+      demo: "",
+      featured: true,
+      order: 1
+    },
+    {
+      id: 2,
+      slug: "raspberry-pi-homelab",
+      title: "3-Node RPi 5 Silent Homelab Cluster",
+      badge: "Active",
+      timeframe: "1 Weekend",
+      categoryKey: "homelab",
+      category: "Infrastructure",
+      icon: "server",
+      summary: "Compact 3-node Raspberry Pi 5 cluster housed in a custom stacked 3D-printed enclosure running K3s lightweight Kubernetes.",
+      image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+      highlights: JSON.stringify(["K3s multi-node control plane with MetalLB", "Custom 5V PWM fan controller tied to core temps", "NFS shared storage via USB3 SSD enclosure"]),
+      bom: JSON.stringify([{ item: "Compute", spec: "3x Raspberry Pi 5 (8GB)" }, { item: "Storage", spec: "3x 500GB NVMe SSD over PCIe HAT" }, { item: "Power", spec: "Anker 100W USB-C GaN charger" }]),
+      tools: JSON.stringify(["PrusaSlicer", "Ansible", "Kubectl"]),
+      learnings: "Passive and active thermal management requires aggressive fan curves on Pi 5 under sustained build loads to prevent thermal throttling.",
+      github: "https://github.com/razikuljoni",
+      demo: "",
+      featured: true,
+      order: 2
+    },
+    {
+      id: 3,
+      slug: "esp32-co2-sentry",
+      title: "ESP32 SCD40 Air Quality Sentry",
+      badge: "Deployed",
+      timeframe: "1 Weekend",
+      categoryKey: "iot",
+      category: "IoT & Sensors",
+      icon: "cpu",
+      summary: "Desk air quality monitor using an ESP32 microcontroller and Sensirion SCD40 photoacoustic CO2 sensor with e-ink display.",
+      image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      highlights: JSON.stringify(["Real-time CO2, temperature, and humidity logging", "MQTT publishing to Home Assistant over Wi-Fi", "Low-power E-ink display update cycle"]),
+      bom: JSON.stringify([{ item: "MCU", spec: "ESP32-C3 SuperMini" }, { item: "Sensor", spec: "Sensirion SCD40 True CO2" }, { item: "Display", spec: "2.13\" Waveshare e-Paper" }]),
+      tools: JSON.stringify(["PlatformIO", "C++", "Home Assistant"]),
+      learnings: "SCD40 periodic background calibration needs to be accounted for when placing sensors near closed windows or direct breath paths.",
+      github: "https://github.com/razikuljoni",
+      demo: "",
+      featured: true,
+      order: 3
+    }
+  ];
 });
 
 // Reset all in-process loader caches — called after admin mutations so

@@ -1,0 +1,46 @@
+---
+export const prerender = true;
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getDynamicConfig } from "../lib/config";
+import { env } from "../lib/env";
+
+const siteConfig = await getDynamicConfig();
+const siteName = siteConfig.name || env.siteName;
+const email = siteConfig.email || env.email;
+---
+
+<BaseLayout title="Privacy Policy" description={`Privacy policy for ${siteName}`}>
+  <article class="container-narrow py-12 sm:py-16">
+    <header class="mb-8">
+      <p class="text-eyebrow">Legal</p>
+      <h1 class="text-display mt-3 text-3xl sm:text-4xl text-aurora">Privacy Policy</h1>
+      <p class="prose-mono mt-2">Last updated: December 2026</p>
+    </header>
+
+    <div class="prose text-[var(--color-fg-muted)] space-y-6 text-sm sm:text-base leading-relaxed">
+      <p>
+        This Privacy Policy describes how <strong>{siteName}</strong> ("I", "me", or "my") collects, uses, and discloses your information when you visit <a href="https://razikuljoni.online" class="text-[var(--color-fg)] underline">razikuljoni.online</a>.
+      </p>
+
+      <h2 class="text-xl font-bold text-[var(--color-fg)] mt-6 mb-3">1. Information Collected</h2>
+      <p>
+        When you visit the site, standard analytical data (such as page views, generalized geographic location, and browser user agent) may be collected via privacy-respecting analytics services to understand traffic patterns. If you submit the contact form, your name, email address, subject, and message are transmitted securely via API (Telegram notification) solely to respond to your inquiry.
+      </p>
+
+      <h2 class="text-xl font-bold text-[var(--color-fg)] mt-6 mb-3">2. Use of Information</h2>
+      <p>
+        Information collected is used exclusively to operate, maintain, and improve the portfolio website, respond to direct communications, and ensure site security.
+      </p>
+
+      <h2 class="text-xl font-bold text-[var(--color-fg)] mt-6 mb-3">3. Cookies</h2>
+      <p>
+        This site uses minimal essential cookies and local storage items solely for remembering interface preferences (such as dark/light theme mode) and session state where applicable.
+      </p>
+
+      <h2 class="text-xl font-bold text-[var(--color-fg)] mt-6 mb-3">4. Contact</h2>
+      <p>
+        If you have any questions about this Privacy Policy, please reach out via email at <a href={`mailto:${email}`} class="text-[var(--color-fg)] underline">{email}</a>.
+      </p>
+    </div>
+  </article>
+</BaseLayout>

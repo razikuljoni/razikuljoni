@@ -14,12 +14,14 @@ if (!slug) return Astro.redirect("/404");
 
 const siteConfig = await getDynamicConfig();
 const blogOrigin = (siteConfig.blogUrl || "https://blog.razikuljoni.xyz").replace(/\/$/, "");
-const siteUrl = (siteConfig.url || "https://razikuljoni.vercel.app").replace(/\/$/, "");
+const siteUrl = (siteConfig.url || "https://razikuljoni.online").replace(/\/$/, "");
 
 // 1. Local post from the admin dashboard?
 let post: any = null;
 try {
   const rows = await db.select().from(posts).where(eq(posts.slug, slug)).limit(1);
+  // drafts are not publicly readable → 404
+  if (rows[0] && rows[0].draft) return Astro.redirect("/404");
   post = rows[0] || null;
 } catch {}
 

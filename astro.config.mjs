@@ -13,7 +13,7 @@ import vercel from '@astrojs/vercel';
 
 const isVercel = !!process.env.VERCEL || process.env.VERCEL_ENV !== undefined;
 
-const SITE = 'https://razikuljoni.vercel.app';
+const SITE = 'https://razikuljoni.online';
 
 /**
  * Minimal .env reader — the config is loaded before Astro injects import.meta.env,
