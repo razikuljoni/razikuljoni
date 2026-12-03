@@ -48,7 +48,7 @@ const fullTitle = title
   : `${author} | Portfolio, Engineering & Writing`;
 const pageDescription =
   description || siteConfig.description || env.siteDescription;
-const siteBaseUrl = siteConfig.url || env.siteUrl || "https://razikuljoni.vercel.app";
+const siteBaseUrl = siteConfig.url || env.siteUrl || "https://razikuljoni.online";
 const ogImage = image || `${siteBaseUrl}/og-image.png`;
 const canonicalURL = new URL(
   canonical || Astro.url.pathname,
@@ -68,7 +68,7 @@ const sameAs: string[] = [
   ...(siteConfig.socials || []).map((s) => s.url),
 ].filter((u): u is string => Boolean(u)).filter((u, i, arr) => arr.indexOf(u) === i);
 
-const siteUrl = (siteConfig.url || env.siteUrl || "https://razikuljoni.vercel.app").replace(/\/$/, "");
+const siteUrl = (siteConfig.url || env.siteUrl || "https://razikuljoni.online").replace(/\/$/, "");
 
 let alumniOf: unknown[] = [];
 try {

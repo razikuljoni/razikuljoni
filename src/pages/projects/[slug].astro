@@ -52,7 +52,7 @@ const gallery = (() => { try { return JSON.parse(project.gallery || "[]"); } cat
 const projectDate = project.projectDate || project.createdAt || new Date().toISOString();
 
 const siteConfig = await getDynamicConfig();
-const siteUrl = (siteConfig.url || "https://razikuljoni.vercel.app").replace(/\/$/, "");
+const siteUrl = (siteConfig.url || "https://razikuljoni.online").replace(/\/$/, "");
 const canonicalUrl = `${siteUrl}/projects/${slug}/`;
 // Site-wide raster OG image (PNG) — social platforms do not render SVG previews
 const ogImage = `${siteUrl}/og-image.png`;

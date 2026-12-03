@@ -53,7 +53,7 @@ export async function GET(context) {
   return rss({
     title: siteConfig.name || "MD Razikul Islam Joni",
     description: siteConfig.description || "Jr. Full-Stack Developer",
-    site: context.site || "https://razikuljoni.vercel.app",
+    site: context.site || "https://razikuljoni.online",
     items: items,
     customData: `<language>en-us</language>`,
   });

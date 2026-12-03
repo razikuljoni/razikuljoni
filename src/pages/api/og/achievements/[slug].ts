@@ -22,8 +22,8 @@ export const GET: APIRoute = async ({ params }) => {
     kicker: a.year ? `Achievement · ${a.year}` : "Achievement",
     title: a.name,
     description: a.description || "",
-    meta: a.url ? ["Proof & story on razikuljoni.vercel.app"] : ["Story on razikuljoni.vercel.app"],
-    footer: "MD Razikul Islam Joni · Jr. Full-Stack Developer · razikuljoni.vercel.app",
+    meta: a.url ? ["Proof & story on razikuljoni.online"] : ["Story on razikuljoni.online"],
+    footer: "MD Razikul Islam Joni · Jr. Full-Stack Developer · razikuljoni.online",
   });
 
   return new Response(svg, {

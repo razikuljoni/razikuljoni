@@ -26,10 +26,10 @@ export const GET: APIRoute = async ({ params }) => {
     description: post.description || "",
     meta: [
       new Date(post.publishedAt).toLocaleDateString("en-US", { month: "short", year: "numeric" }),
-      "razikuljoni.vercel.app",
+      "razikuljoni.online",
     ],
     tags,
-    footer: "MD Razikul Islam Joni · Jr. Full-Stack Developer · razikuljoni.vercel.app",
+    footer: "MD Razikul Islam Joni · Jr. Full-Stack Developer · razikuljoni.online",
   });
 
   return new Response(svg, {
