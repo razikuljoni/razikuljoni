@@ -10,6 +10,13 @@ export const onRequest = defineMiddleware(async ({ url, cookies, redirect }, nex
   const isProtected = (path.startsWith('/cat') || path.startsWith('/api/admin')) && !PUBLIC_ROUTES.includes(path);
 
   if (isProtected) {
+    if (path === '/api/admin/auto-publish') {
+      const authHeader = request.headers.get("Authorization");
+      const expectedSecret = process.env.AUTO_PUBLISH_SECRET || "";
+      if (expectedSecret && authHeader === `Bearer ${expectedSecret}`) {
+        return next();
+      }
+    }
     const sessionCookie = cookies.get("admin_session");
     
     if (!sessionCookie?.value) {

@@ -9,7 +9,7 @@ import JsonLd from "../components/seo/JsonLd.astro";
 import { env } from "../lib/env";
 
 const siteConfig = await getDynamicConfig();
-const siteUrl = (siteConfig.url || env.siteUrl || "https://razikuljoni.vercel.app").replace(/\/$/, "");
+const siteUrl = (siteConfig.url || env.siteUrl || "https://razikuljoni.online").replace(/\/$/, "");
 const author = siteConfig.author || "MD Razikul Islam Joni";
 
 const schema = {

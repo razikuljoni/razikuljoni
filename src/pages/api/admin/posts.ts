@@ -1,5 +1,6 @@
 import type { APIRoute } from "astro";
 import { db, posts } from "../../../db";
+import { purgeSiteCaches } from "../../../lib/config";
 import { desc, eq } from "drizzle-orm";
 
 export const prerender = false;

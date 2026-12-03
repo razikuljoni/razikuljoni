@@ -1,0 +1,46 @@
+---
+export const prerender = true;
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getDynamicConfig } from "../lib/config";
+import { env } from "../lib/env";
+
+const siteConfig = await getDynamicConfig();
+const siteName = siteConfig.name || env.siteName;
+const email = siteConfig.email || env.email;
+---
+
+<BaseLayout title="Terms & Conditions" description={`Terms and conditions for ${siteName}`}>
+  <article class="container-narrow py-12 sm:py-16">
+    <header class="mb-8">
+      <p class="text-eyebrow">Legal</p>
+      <h1 class="text-display mt-3 text-3xl sm:text-4xl text-aurora">Terms & Conditions</h1>
+      <p class="prose-mono mt-2">Last updated: December 2026</p>
+    </header>
+
+    <div class="prose text-[var(--color-fg-muted)] space-y-6 text-sm sm:text-base leading-relaxed">
+      <p>
+        Welcome to <strong>razikuljoni.online</strong>. By accessing or using this website, you agree to comply with and be bound by the following terms and conditions.
+      </p>
+
+      <h2 class="text-xl font-bold text-[var(--color-fg)] mt-6 mb-3">1. Intellectual Property</h2>
+      <p>
+        All content on this website—including source code, case studies, text, graphics, photography, and UI design—is the intellectual property of {siteName} unless otherwise stated. You may not reproduce, distribute, or republish any content without explicit prior permission.
+      </p>
+
+      <h2 class="text-xl font-bold text-[var(--color-fg)] mt-6 mb-3">2. Acceptable Use</h2>
+      <p>
+        You agree to use this site only for lawful purposes. You must not attempt to bypass security controls, transmit malicious software, scrape content aggressively, or flood contact APIs with spam.
+      </p>
+
+      <h2 class="text-xl font-bold text-[var(--color-fg)] mt-6 mb-3">3. Limitation of Liability</h2>
+      <p>
+        This portfolio and its case studies/projects are provided on an "as is" basis without warranties of any kind. {siteName} shall not be held liable for any direct or indirect damages arising from the use of this website or external links provided herein.
+      </p>
+
+      <h2 class="text-xl font-bold text-[var(--color-fg)] mt-6 mb-3">4. Changes</h2>
+      <p>
+        These terms may be updated at any time without prior notice. Continued use of the site constitutes acceptance of the modified terms.
+      </p>
+    </div>
+  </article>
+</BaseLayout>

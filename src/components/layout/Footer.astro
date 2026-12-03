@@ -18,6 +18,11 @@ const links = [
 const resolvedLinks = links.length > 0
   ? links
   : socials.map((s) => ({ label: s.name, href: s.url }));
+
+const legalLinks = [
+  { label: "Privacy Policy", href: "/privacy" },
+  { label: "Terms", href: "/terms" },
+];
 ---
 
 <footer class="site-footer">
@@ -26,20 +31,21 @@ const resolvedLinks = links.length > 0
       <p class="footer-copyright">© {year} {author}</p>
       {siteConfig.footerTagline && <p class="footer-tagline">{siteConfig.footerTagline}</p>}
     </div>
-    {resolvedLinks.length > 0 && (
-      <nav class="footer-nav" aria-label="Footer">
-        {resolvedLinks.map((s) => (
-          <a
-            href={s.href}
-            target={s.href.startsWith("http") ? "_blank" : undefined}
-            rel={s.href.startsWith("http") ? "noopener noreferrer" : undefined}
-            class="footer-link"
-          >
-            {s.label}
-          </a>
-        ))}
-      </nav>
-    )}
+    <nav class="footer-nav" aria-label="Footer">
+      {resolvedLinks.map((s) => (
+        <a
+          href={s.href}
+          target={s.href.startsWith("http") ? "_blank" : undefined}
+          rel={s.href.startsWith("http") ? "noopener noreferrer" : undefined}
+          class="footer-link"
+        >
+          {s.label}
+        </a>
+      ))}
+      {legalLinks.map((l) => (
+        <a href={l.href} class="footer-link">{l.label}</a>
+      ))}
+    </nav>
   </div>
 </footer>
 

@@ -1,3 +1,4 @@
+import rehypeSanitize from "rehype-sanitize";
 import { unified } from "unified";
 import remarkParse from "remark-parse";
 import remarkGfm from "remark-gfm";
@@ -59,6 +60,7 @@ const processor = unified()
   .use(rehypeAutolinkHeadings)
   .use(rehypeKatex)
   .use(rehypeHighlight)
+  .use(rehypeSanitize)
   .use(rehypeStringify, { allowDangerousHtml: true });
 
 function preprocessCodeBlocks(raw: string): { text: string } {

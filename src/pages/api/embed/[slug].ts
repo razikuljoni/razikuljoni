@@ -12,14 +12,14 @@ export const GET: APIRoute = async ({ params }) => {
 
   try {
     const allPosts = await db.query.posts.findMany();
-    const post = allPosts.find((p: any) => p.slug === slug);
+    const post = allPosts.find((p: any) => p.slug === slug && p.draft === false);
     if (!post) {
       return new Response("Post not found", { status: 404 });
     }
 
     const { html } = await renderMarkdown(post.content);
-    const title = post.title;
-    const description = post.description;
+    const title = (post.title || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const description = (post.description || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
     const embedHtml = `
       <div class="embed-header">
