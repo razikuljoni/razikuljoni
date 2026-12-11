@@ -5,14 +5,14 @@
 <text x="570.0" y="110" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">JUNIOR FULL-STACK DEVELOPER · Next.js · React · Node.js</text>
 <text x="570.0" y="132" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">TypeScript · Express.js · NestJS · PostgreSQL · MongoDB</text>
 <text x="570.0" y="154" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="1.5" fill="#8b949e">Based in Dhaka, BD  ·  Open for Remote &amp; Relocation  ·  Jr. Full-Stack Developer</text>
-<line x1="44" y1="166" x2="430.9" y2="166" stroke="#30363d" stroke-width="1"/>
-<line x1="709.1" y1="166" x2="1096" y2="166" stroke="#30363d" stroke-width="1"/>
-<g transform="translate(438.9 162) scale(0.9)" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="-6.5" y="-5" width="13" height="11.5" rx="2"/><path d="M-3 -7.2 v3 M3 -7.2 v3 M-6.5 -1.2 h13"/></g>
-<text x="570.0" y="170" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b949e">Today · Thursday, Dec 10 2026</text>
+<line x1="44" y1="166" x2="438.7" y2="166" stroke="#30363d" stroke-width="1"/>
+<line x1="701.3" y1="166" x2="1096" y2="166" stroke="#30363d" stroke-width="1"/>
+<g transform="translate(446.7 162) scale(0.9)" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="-6.5" y="-5" width="13" height="11.5" rx="2"/><path d="M-3 -7.2 v3 M3 -7.2 v3 M-6.5 -1.2 h13"/></g>
+<text x="570.0" y="170" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b949e">Today · Friday, Dec 11 2026</text>
 <rect x="244" y="186" width="318" height="92" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
 <g transform="translate(272 214) scale(1.15)" fill="none" stroke="#3fb950" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-5.2" r="2"/><circle cx="0" cy="5.2" r="2"/><circle cx="6.8" cy="0" r="2"/><path d="M0 -3.2 L0 3.2 M0 0 C4.8 0 6.8 -1.4 6.8 -2"/></g>
 <text x="294" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b949e">commits</text>
-<text x="294" y="256" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="bold" fill="#e6edf3">0</text>
+<text x="294" y="256" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="bold" fill="#e6edf3">6</text>
 <text x="538" y="218" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b949e">added</text>
 <text x="538" y="256" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="bold" fill="#3fb950">+0</text>
 <rect x="578" y="186" width="318" height="92" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
@@ -48,7 +48,8 @@
 <rect x="356" y="346" width="9" height="12" rx="1.5" fill="#e6edf3"/>
 <rect x="367" y="346" width="9" height="12" rx="1.5" fill="#e6edf3"/>
 <rect x="378" y="346" width="9" height="12" rx="1.5" fill="#e6edf3"/>
-<text x="540" y="356" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b949e">69%</text>
+<rect x="389" y="346" width="9" height="12" rx="1.5" fill="#e6edf3"/>
+<text x="540" y="356" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b949e">70%</text>
 <text x="32" y="383" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="normal" fill="#8b949e">Javascript</text>
 <rect x="158" y="373" width="339" height="12" rx="2" fill="#161b22"/>
 <rect x="158" y="373" width="9" height="12" rx="1.5" fill="#e6edf3"/>
@@ -84,7 +85,7 @@
 <text x="852.0" y="320" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="4" fill="#8b949e">ALL TIME</text>
 <text x="596" y="356" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b949e">Contributions</text>
 <text x="704.8" y="356" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#30363d">........</text>
-<text x="824.0" y="356" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">9,638</text>
+<text x="824.0" y="356" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">9,659</text>
 <text x="874.0" y="356" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b949e">Net lines</text>
 <text x="952.4" y="356" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#30363d">.............</text>
 <text x="1108" y="356" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">+2.5M</text>
@@ -93,17 +94,17 @@
 <text x="824.0" y="390" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">7</text>
 <text x="874.0" y="390" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b949e">Public repos</text>
 <text x="975.2" y="390" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#30363d">............</text>
-<text x="1108" y="390" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">162</text>
+<text x="1108" y="390" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">164</text>
 <text x="596" y="424" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b949e">Followers</text>
 <text x="674.4" y="424" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#30363d">................</text>
 <text x="824.0" y="424" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">10</text>
 <text x="874.0" y="424" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b949e">Longest streak</text>
 <text x="990.4" y="424" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#30363d">......</text>
-<text x="1108" y="424" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">82 days</text>
+<text x="1108" y="424" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">84 days</text>
 <text x="596" y="458" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b949e">Dev score</text>
 <text x="674.4" y="458" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#30363d">.....</text>
 <text x="824.0" y="458" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">68/100 · B+</text>
 <text x="874.0" y="458" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b949e">Account age</text>
 <text x="967.6" y="458" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#30363d">.....</text>
-<text x="1108" y="458" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">6y 4mo 24d</text>
+<text x="1108" y="458" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" fill="#e6edf3">6y 4mo 25d</text>
 </svg>
