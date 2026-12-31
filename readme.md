@@ -1,6 +1,11 @@
 <!-- TODAY:START -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="MD Razikul Islam Joni — Full-Stack Developer, Dhaka, Bangladesh" src="assets/banner-dark.svg" width="100%">
+</picture>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/razikuljoni/razikuljoni/main/hero.svg" width="100%" alt="MD Razikul Islam Joni - live GitHub dashboard"/><br/>
+  <!-- <img src="https://raw.githubusercontent.com/razikuljoni/razikuljoni/main/hero.svg" width="100%" alt="MD Razikul Islam Joni - live GitHub dashboard"/><br/> -->
   <img src="https://raw.githubusercontent.com/razikuljoni/razikuljoni/main/contribs.svg" width="100%" alt="MD Razikul Islam Joni - contributions this year and latest merged commit"/>
 </p>
 <!-- TODAY:END -->
@@ -157,14 +162,23 @@ Passionate **Full-Stack / MERN / Frontend Developer** based in **Dhaka, Banglade
 <!-- FEATURED:START -->
 ## 🌟 Featured Projects
 
-| Project | Tech Stack | Key Features | Repository |
-|:---|:---|:---|:---:|
-| **[Circuit-Retail-ERP](https://github.com/razikuljoni/Circuit-Retail-ERP)** | `Next.js` `React` `Prisma` `SQLite` `Tailwind` | Production-ready retail ERP — POS invoicing, stock ledger, expenses & live daily sales analytics. | [View Repo](https://github.com/razikuljoni/Circuit-Retail-ERP) |
-| **[SensorGrid](https://github.com/razikuljoni/SensorGrid)** | `Next.js` `WebSockets` `Zustand` `Tailwind` | Real-time IoT monitoring dashboard with live sensor visualization & WebSocket telemetry streaming. | [View Repo](https://github.com/razikuljoni/SensorGrid) |
-| **[Z Shop](https://github.com/razikuljoni/z-shop)** | `Next.js` `Express` `MongoDB` `Prisma` | Full-stack e-commerce platform with smart product recommendations & real-time order tracking. | [View Repo](https://github.com/razikuljoni/z-shop) |
-| **[InsightDoc](https://github.com/razikuljoni/insightdoc)** | `NestJS` `PostgreSQL` `Prisma` `Docker` | Enterprise RAG platform for PDF analytics with structured extraction & citation answers. | [View Repo](https://github.com/razikuljoni/insightdoc) |
-| **[Nexora POS](https://github.com/razikuljoni/nexora-pos)** | `Next.js` `TypeScript` `Zustand` `Tailwind` | Offline-first Point of Sale & predictive inventory management system for high-throughput retail. | [View Repo](https://github.com/razikuljoni/nexora-pos) |
-| **[Chronos 3D](https://github.com/razikuljoni/chronos-3d)** | `Three.js` `WebGL` `React` `Framer Motion` | WebGL luxury smartwatch experience with procedural 3D watch rendering & scroll choreography. | [View Repo](https://github.com/razikuljoni/chronos-3d) |
+<table>
+  <tr>
+    <td colspan="2" width="66%" valign="top"><a href="https://dokanos.onrender.com"><img src="assets/bento-dokanos.png" alt="DokanOS — multi-tenant POS, inventory and baki SaaS for Bangladeshi shops" width="100%"></a><br><b><a href="https://dokanos.onrender.com">DokanOS</a></b> — A shop-management SaaS built for small Bangladeshi stores that still run sales, stock and customer credit (<i>baki</i>) from paper khata notebooks. DokanOS brings POS billing, inventory tracking, customer baki ledgers, low-stock alerts and daily sales reports into one workspace, with separate owner/staff roles and real-time updates across counters. Each shop gets its own isolated workspace — Free at ৳0, Pro at ৳499/month.<br><sub>React · TypeScript · Node.js · PostgreSQL · Socket.io</sub><br><a href="https://dokanos.onrender.com"><b>Live Site</b></a> · <a href="https://github.com/razikuljoni/DokanOS"><b>Source Code</b></a></td>
+    <td width="34%" valign="top"><a href="https://sensor-grid-gamma.vercel.app"><img src="assets/bento-sensorgrid.png" alt="SensorGrid — real-time sensor dashboard with live SSE telemetry" width="100%"></a><br><b><a href="https://sensor-grid-gamma.vercel.app">SensorGrid</a></b> — A real-time monitoring dashboard for sensor networks, the kind used to watch temperature, humidity and machine conditions in factories, warehouses and cold storage. Readings stream live into the browser over Server-Sent Events — no page refresh — with threshold alerts when a value goes out of range and historical charts to spot trends over time.<br><sub>Next.js · TypeScript · Prisma · PostgreSQL · SSE</sub><br><a href="https://sensor-grid-gamma.vercel.app"><b>Live Site</b></a> · <a href="https://github.com/razikuljoni/SensorGrid"><b>Source Code</b></a></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://z-shop-online.vercel.app"><img src="assets/z-shop.png" alt="z-shop — e-commerce storefront" width="100%"></a><br><b><a href="https://z-shop-online.vercel.app">z-shop</a></b><br>A full-stack e-commerce store built end to end: customers browse and search products, manage a cart, apply coupons and check out with cash on delivery — the payment method most Bangladeshi shoppers actually use. Behind it sits an admin panel for managing products, orders and customers, with prices always calculated on the server so the total can never be tampered with from the browser.<br><sub>Next.js · TypeScript · Prisma · PostgreSQL · Clerk</sub><br><a href="https://z-shop-online.vercel.app"><b>Live Site</b></a> · <a href="https://github.com/razikuljoni/z-shop"><b>Source Code</b></a></td>
+    <td width="50%" valign="top"><a href="https://purakirti-atlas.vercel.app"><img src="assets/purakirti.png" alt="Purakirti Atlas — map of Bangladesh's gazetted archaeological sites" width="100%"></a><br><b><a href="https://purakirti-atlas.vercel.app">Purakirti Atlas</a></b><br>Bangladesh has 555 officially gazetted archaeological sites, but the records sit scattered across government PDFs and lists that nobody can explore. Purakirti Atlas turns them into a bilingual (English/বাংলা) interactive map for students, travellers and researchers — 477 sites mapped from official records, and the remaining 78 honestly shown as unmapped rather than guessed. Every site has its own page, with district filters and heritage trails to plan a visit.<br><sub>Next.js · TypeScript · MapLibre · GIS</sub><br><a href="https://purakirti-atlas.vercel.app"><b>Live Site</b></a> · <a href="https://github.com/razikuljoni/purakirti-atlas"><b>Source Code</b></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://ignoregen.vercel.app"><img src="assets/ignoregen.png" alt="IgnoreGen — .gitignore generator" width="100%"></a><br><b><a href="https://ignoregen.vercel.app">IgnoreGen</a></b><br>A small developer tool that solves an everyday annoyance: starting a project and hand-writing a <code>.gitignore</code> file so build folders, dependencies and secrets never get committed. Pick from 65 templates for languages, frameworks and tools, combine several into one file, then copy or download it instantly — no sign-up, no setup.<br><sub>Next.js · TypeScript · Tailwind</sub><br><a href="https://ignoregen.vercel.app"><b>Live Site</b></a> · <a href="https://github.com/razikuljoni/ignoregen"><b>Source Code</b></a></td>
+    <td width="50%" valign="top"><a href="https://ghuri-landing.vercel.app"><img src="assets/ghuri.png" alt="Ghuri — product landing page" width="100%"></a><br><b><a href="https://ghuri-landing.vercel.app">Ghuri</a></b><br>An animated product landing page concept for a Bangladeshi kite (<i>ghuri</i>) brand, built to show front-end craft: scroll-driven motion, product storytelling sections and a fully responsive layout that feels alive on mobile and desktop. It is a design demo, not a real store — all pricing on the page is sample pricing, clearly labelled as such.<br><sub>Next.js · React · TypeScript · Tailwind · Motion</sub><br><a href="https://ghuri-landing.vercel.app"><b>Live Site</b></a> · <a href="https://github.com/razikuljoni/ghuri-landing"><b>Source Code</b></a></td>
+  </tr>
+</table>
 <!-- FEATURED:END -->
 
 ---
