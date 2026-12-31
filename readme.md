@@ -1,6 +1,11 @@
 <!-- TODAY:START -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="MD Razikul Islam Joni — Full-Stack Developer, Dhaka, Bangladesh" src="assets/banner-dark.svg" width="100%">
+</picture>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/razikuljoni/razikuljoni/main/hero.svg" width="100%" alt="MD Razikul Islam Joni - live GitHub dashboard"/><br/>
+  <!-- <img src="https://raw.githubusercontent.com/razikuljoni/razikuljoni/main/hero.svg" width="100%" alt="MD Razikul Islam Joni - live GitHub dashboard"/><br/> -->
   <img src="https://raw.githubusercontent.com/razikuljoni/razikuljoni/main/contribs.svg" width="100%" alt="MD Razikul Islam Joni - contributions this year and latest merged commit"/>
 </p>
 <!-- TODAY:END -->
